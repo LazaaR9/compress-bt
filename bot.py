@@ -14,10 +14,10 @@ from pyrogram.errors import FloodWait
 
 # Bot configuration
 class Config:
-    API_ID = 3281305
-    API_HASH = "a9e62ec83fe3c22379e3e19195c8b3f6"
-    BOT_TOKEN = "6519805517:AAFiX-NMkszvdThiwIplnFLHgDB78J_LbQw"
-    AUTH_USERS = [6147004598, 6052965703, 6953453057, 1427670935, 5426110168]
+    API_ID = 25918874
+    API_HASH = "87c7c525932cf3d753bea33786ad71ee"
+    BOT_TOKEN = "7344124882:AAHmire_yis8ZfLU6kj6gSl6FpUUxbvEMuw"
+    AUTH_USERS = [5179011789]
     TEMP_FOLDER = "downloads"
     PRESET = "veryfast"  # Default preset
     CRF = "28"  # Default CRF value for x264
