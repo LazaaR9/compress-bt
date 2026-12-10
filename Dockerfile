@@ -22,12 +22,7 @@ WORKDIR /app
 RUN python3 -m pip install --no-cache-dir --upgrade pip setuptools wheel
 
 # Install Python packages
-RUN pip install --no-cache-dir \
-    pyrogram==2.0.106 \
-    tgcrypto==1.2.5 \
-    python-dotenv==1.0.0 \
-    aiofiles==23.2.1 \
-    hachoir==3.2.0
+RUN pip install --no-cache-dir -r requirements.txt
 
 # Verify installations
 RUN pip list
