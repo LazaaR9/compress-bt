@@ -18,6 +18,9 @@ RUN ffmpeg -version
 # Set working directory
 WORKDIR /app
 
+# Copy the application
+COPY . .
+
 # Install pip and setuptools first
 RUN python3 -m pip install --no-cache-dir --upgrade pip setuptools wheel
 
@@ -26,9 +29,6 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 # Verify installations
 RUN pip list
-
-# Copy the application
-COPY . .
 
 # Create downloads directory
 RUN mkdir -p downloads
